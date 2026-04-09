@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Card do Bowser</title>
+
+  <style>
+    body {
+      background-color: #1a1a1a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      background-color: #2b0000;
+      border: 3px solid orange;
+      border-radius: 12px;
+      width: 280px;
+      text-align: center;
+      padding: 20px;
+      color: white;
+    }
+
+    .card h1 {
+      color: orange;
+      font-size: 28px;
+      margin-bottom: 4px;
+    }
+
+    .card .tipo {
+      background-color: orange;
+      color: black;
+      font-weight: bold;
+      padding: 4px 12px;
+      border-radius: 20px;
+      display: inline-block;
+      font-size: 13px;
+      margin-bottom: 16px;
+    }
+
+    .card .emoji {
+      font-size: 80px;
+      margin: 10px 0;
+    }
+
+    .status {
+      text-align: left;
+      margin-top: 16px;
+    }
+
+    .status p {
+      margin: 6px 0 2px;
+      font-size: 13px;
+      color: #ccc;
+    }
+
+    .barra-fundo {
+      background-color: #444;
+      border-radius: 6px;
+      height: 14px;
+      width: 100%;
+    }
+
+    .barra-preenchida {
+      height: 14px;
+      border-radius: 6px;
+    }
+
+    .verde   { background-color: #44cc44; width: 90%; }
+    .laranja { background-color: #ff6600; width: 95%; }
+    .azul    { background-color: #4488ff; width: 70%; }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+
+    <img src="https://static.wikia.nocookie.net/villains/images/3/3f/SMBW_Bowser_Artwork.png/revision/latest?cb=20230901185043" width="150" alt="Bowser" />
+
+    <h1>Bowser</h1>
+    <span class="tipo">⚔️ Vilão</span>
+
+    <div class="status">
+
+      <p>❤️ Vida</p>
+      <div class="barra-fundo">
+        <div class="barra-preenchida verde"></div>
+      </div>
+
+      <p>🔥 Poder</p>
+      <div class="barra-fundo">
+        <div class="barra-preenchida laranja"></div>
+      </div>
+
+      <p>🛡️ Defesa</p>
+      <div class="barra-fundo">
+        <div class="barra-preenchida azul"></div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
